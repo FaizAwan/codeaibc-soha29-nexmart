@@ -1,2 +1,5 @@
-# codeaibc-soha29-nexmart
-Nexmart by Soha Zehra
+# Nexmart
+
+Built by **Soha Zehra** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/soha29/nexmart/
